@@ -1,0 +1,4 @@
+interface:
+  display_name: "Attack Path Analysis"
+  short_description: "Trace a security finding from source to sink"
+  default_prompt: "Use $attack-path-analysis to trace this security finding from source to sink and assess its severity."

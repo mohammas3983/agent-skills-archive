@@ -1,0 +1,3 @@
+Source: https://raw.githubusercontent.com/expo/skills/main/plugins/expo/skills/expo-web-to-native/SKILL.md SHA256: 0F13F605A8399B9253F93B0E63F786AABEB24381C4F8CEF453C4206062EFCD03 Installed as static Markdown only 2026-11-12
+Source: https://raw.githubusercontent.com/expo/skills/main/plugins/expo/skills/expo-web-to-native/references/false-friends.md SHA256: A6E526BEE7E26651AC505E515F3BE0AA87A9F71B1F8FB4CCBA770FD708D1829A Installed as static Markdown only 2026-11-12
+Source: https://raw.githubusercontent.com/expo/skills/main/plugins/expo/skills/expo-web-to-native/references/native-patterns.md SHA256: CA222D56944858C7608B941A4B4623AB537ABFD4F6A3B9473FD15E8E96BF80A3 Installed as static Markdown only 2026-11-12

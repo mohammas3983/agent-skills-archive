@@ -1,0 +1,5 @@
+SKILL.md: original DELIVA instructions, not a copy or adaptation of Vinta's skill.
+Official Django 5.2 reference pin: https://github.com/django/django/tree/024c26b1e77ea5b1b158265167ade47927a64c06 (5.2.14)
+LICENSE: Django Software Foundation BSD-3-Clause, LICENSE at the above pin.
+LICENSE SHA256: B846415D1B514E9C1DFF14A22DEB906D794BC546CA6129F950A18CD091E2A669
+The pinned license bytes match the installed Django 5.2.18 distribution's main LICENSE. Only the license is vendored from Django; the exact 5.2.18 upstream text fetch timed out. Relevant API signatures checked read-only in installed Django 5.2.18. Use the installed APIs and official docs for patch-specific behavior.

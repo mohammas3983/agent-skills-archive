@@ -1,0 +1,4 @@
+Source: https://raw.githubusercontent.com/obra/superpowers/main/skills/verification-before-completion/SKILL.md
+Retrieved: 2026-11-12
+SHA256: 2BEFE7FC55BCADAA3D97DD9E8EFEB633D2561C0EBE74C5A8B17C4D9E7E4520B3
+Only SKILL.md installed. No scripts/hooks/dependencies executed.

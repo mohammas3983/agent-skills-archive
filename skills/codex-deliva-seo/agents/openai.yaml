@@ -1,0 +1,6 @@
+interface:
+  display_name: "DELIVA SEO"
+  short_description: "Audit, fix and verify DELIVA Google readiness"
+  default_prompt: "Use $deliva-seo to audit and improve DELIVA SEO, verify the deployed result, and report Google indexing readiness with evidence."
+policy:
+  allow_implicit_invocation: true

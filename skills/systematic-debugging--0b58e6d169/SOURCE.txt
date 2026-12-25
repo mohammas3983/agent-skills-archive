@@ -1,0 +1,4 @@
+Source: https://raw.githubusercontent.com/obra/superpowers/main/skills/systematic-debugging/SKILL.md
+Retrieved: 2026-11-12
+SHA256: 51C6435D98C83C42C96BA7C35725A0B2C376CD487FB1A4E6BD0DDBE7E33EF202
+Only SKILL.md installed. No scripts/hooks/dependencies executed.

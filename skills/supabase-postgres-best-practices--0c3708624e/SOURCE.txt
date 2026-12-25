@@ -1,0 +1,8 @@
+Upstream: https://github.com/supabase/agent-skills
+Commit: c9be0e931b7930f7d02126d04774d904c381e7d7
+Version: 1.1.1
+Root license: LICENSE (MIT)
+LICENSE SHA256: B65E575EB4F04A13C187D64E958321298E2AB84D67AA8428819F362056BA292C
+Upstream directory: skills/supabase-postgres-best-practices/
+Upstream SKILL.md SHA256: AD65E776F45E761BAFC609D3F506C77C1032225AA65E0C4C02F241B8071E5855
+Local SKILL.md narrows scope to three reviewed references copied unchanged from that directory. No scripts or hosted service configuration.

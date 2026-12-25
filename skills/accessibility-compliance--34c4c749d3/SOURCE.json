@@ -1,0 +1,37 @@
+{
+  "repository": "wshobson/agents",
+  "commit": "31c8c6b062bfdd68486c5af0792d050ea0157213",
+  "license": "MIT",
+  "files": [
+    {
+      "path": "LICENSE",
+      "bytes": 1068,
+      "sha256": "f89abb55d9f073f38f1703e4518f0613c788c6174be7f13b8dfe48a1c076c746"
+    },
+    {
+      "path": "plugins/ui-design/skills/accessibility-compliance/SKILL.md",
+      "bytes": 2402,
+      "sha256": "3ad0fbcb0a69b69e70652641a8eeb59f168cceb4bc9d9b9c8b47154072b9e1a2"
+    },
+    {
+      "path": "plugins/ui-design/skills/accessibility-compliance/references/aria-patterns.md",
+      "bytes": 13204,
+      "sha256": "72e2f2cb2d168bb5d82260b703be863a6371284ba3cf4ac22da28a309728c14a"
+    },
+    {
+      "path": "plugins/ui-design/skills/accessibility-compliance/references/details.md",
+      "bytes": 9668,
+      "sha256": "1789504a4268186e62126059da48d8deb95d36631fac6263b368e715df2ca2fb"
+    },
+    {
+      "path": "plugins/ui-design/skills/accessibility-compliance/references/mobile-accessibility.md",
+      "bytes": 13077,
+      "sha256": "b293d6c2b0a44c7f6ebb4848f7fe09d33713e91bbb1b97d88a561e7360b90201"
+    },
+    {
+      "path": "plugins/ui-design/skills/accessibility-compliance/references/wcag-guidelines.md",
+      "bytes": 14206,
+      "sha256": "09bf683d0e15c7100bd9d1bc4a5e7bf019c580fd447bceccdd0ee30d4ccc01ce"
+    }
+  ]
+}

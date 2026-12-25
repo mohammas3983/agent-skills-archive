@@ -1,0 +1,7 @@
+interface:
+  display_name: "Engineering JARVIS"
+  short_description: "Research, automate, and verify engineering projects"
+  default_prompt: "Use $engineering-jarvis to complete this engineering project with version-aware research, a persistent roadmap, efficient automation, and verified results."
+
+policy:
+  allow_implicit_invocation: false

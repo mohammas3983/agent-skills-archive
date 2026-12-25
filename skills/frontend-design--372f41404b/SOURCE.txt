@@ -1,0 +1,4 @@
+Source: https://raw.githubusercontent.com/anthropics/skills/main/skills/frontend-design/SKILL.md
+Retrieved: 2026-11-12
+SHA256: D91970639E9F5C37682AC7AB60094D35F1C7C1F38D731BD56396563AEE10C1D3
+Only SKILL.md installed. No scripts/hooks/dependencies executed.

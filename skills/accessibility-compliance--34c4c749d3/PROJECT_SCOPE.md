@@ -1,0 +1,1 @@
+Imported reference skill. D:/CheckSayadi/AGENTS.md and owner authorization take precedence. Apply only to CheckSayadi. No Food/DELIVA access, provider calls, deployment, telemetry, or arbitrary script execution is authorized. Reuse the existing Vanilla JS/Express stack; React examples are examples, not a migration requirement.

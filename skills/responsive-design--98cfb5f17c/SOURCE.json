@@ -1,0 +1,37 @@
+{
+  "repository": "wshobson/agents",
+  "commit": "31c8c6b062bfdd68486c5af0792d050ea0157213",
+  "license": "MIT",
+  "files": [
+    {
+      "path": "LICENSE",
+      "bytes": 1068,
+      "sha256": "f89abb55d9f073f38f1703e4518f0613c788c6174be7f13b8dfe48a1c076c746"
+    },
+    {
+      "path": "plugins/ui-design/skills/responsive-design/SKILL.md",
+      "bytes": 1989,
+      "sha256": "c8bd56f8fc0f122c4ff392b02617f0e6bb4a353b2d0189235c6ee77cdcfe8690"
+    },
+    {
+      "path": "plugins/ui-design/skills/responsive-design/references/breakpoint-strategies.md",
+      "bytes": 10658,
+      "sha256": "d086c14641856aacdd38fd8aebf2988fb0055b7ed1b8773feb3104e69c7d1506"
+    },
+    {
+      "path": "plugins/ui-design/skills/responsive-design/references/container-queries.md",
+      "bytes": 9913,
+      "sha256": "67b1697186a531751ec2aa364506919b9ae44680744603613c511d5132eb5a24"
+    },
+    {
+      "path": "plugins/ui-design/skills/responsive-design/references/details.md",
+      "bytes": 10667,
+      "sha256": "6b8d84250249319719fc5d4a545628267edd16b8763c107536cf7341d37740b4"
+    },
+    {
+      "path": "plugins/ui-design/skills/responsive-design/references/fluid-layouts.md",
+      "bytes": 10731,
+      "sha256": "d67ad19e57b015101da5d4c4a9208015909f60b89db5b7922d0bf9ca17673860"
+    }
+  ]
+}

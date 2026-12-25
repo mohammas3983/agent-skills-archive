@@ -1,0 +1,7 @@
+interface:
+  display_name: "Engineering JARVIS"
+  short_description: "Direct engineering app control and verified results"
+  default_prompt: "Use $engineering-jarvis to directly control my engineering app with Computer Use, maintain a persistent roadmap, research version compatibility, and verify the result."
+
+policy:
+  allow_implicit_invocation: false

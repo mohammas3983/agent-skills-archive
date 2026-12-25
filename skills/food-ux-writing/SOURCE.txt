@@ -1,0 +1,1 @@
+Source: https://raw.githubusercontent.com/content-designer/ux-writing-skill/main/SKILL.md SHA256: 67DDA2A5BA7E26F69860E1018A37068CA201735FF8AE98199C143138D91B4550 Installed as static Markdown only 2026-11-12

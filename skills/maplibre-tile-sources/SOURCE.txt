@@ -1,0 +1,7 @@
+Upstream: https://github.com/maplibre/maplibre-agent-skills
+Commit: 95e53bd828b8718301c2fcd83369f059b02046b4
+Version: provisional snapshot (no skill version declared)
+Paths: skills/maplibre-tile-sources/SKILL.md, LICENSE.md (MIT)
+Upstream SKILL.md SHA256: 521555C1C33974EC5A5381DE6E20FDA04DDDAFEE152D732C1499C200F472C5DD
+LICENSE.md SHA256: 6332E44FC43E116D41914F0B117C8BFC3184E4D0B9B38249E7844F7550AF310A
+Adapted for bounded DELIVA review; omitted issue filing and pinned links to excluded sibling skills. No scripts or evals copied.

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Fullsite Design & API Audit"
+  short_description: "Exhaustive responsive UI and backend connection audit"
+  default_prompt: "Use $fullsite-design-api-audit to audit every page of this project on mobile and desktop, inspect screenshots and interactions, trace visible data and controls to the API/backend, and report detailed evidence-backed findings in Persian."
